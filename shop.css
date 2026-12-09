@@ -16,3 +16,6 @@
 .portfolio-return{display:inline-flex;align-items:center;gap:6px;padding:10px 14px;border:1px solid rgba(32,35,52,.22);border-radius:999px;font-size:12px;font-weight:700;white-space:nowrap}
 .portfolio-return:hover{background:#e0e1e8}
 @media(max-width:760px){.portfolio-return{margin-top:8px;justify-content:center}}
+
+.visual-resolve{background:linear-gradient(140deg,#1f2a2e,#23363d 55%,#2e5560);color:#fff}.visual-resolve .visual-tag,.visual-resolve .visual-foot{color:#9fd9ea}
+.visual-reels{background:linear-gradient(140deg,#2a2420,#3d3024 55%,#6b4a2a);color:#fff}.visual-reels .visual-tag,.visual-reels .visual-foot{color:#ffd59a}
