@@ -5,11 +5,11 @@
   "rewrites": [
     {
       "source": "/shop",
-      "destination": "/shop.html"
+      "destination": "/shop"
     },
     {
       "source": "/",
-      "destination": "/surya-portfolio-v2.html"
+      "destination": "/surya-portfolio-v2"
     }
   ]
 }
